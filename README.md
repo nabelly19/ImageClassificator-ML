@@ -16,6 +16,7 @@ This flow combines the power of deep representations with the simplicity, speed,
 
 The dataset must follow the structure:
 
+```
 dataset/
 class_1/
 img1.jpg
@@ -26,6 +27,7 @@ img1.jpg
 img2.png
 ...
 ...
+```
 
 You may also provide the dataset (following the structure above) as a `.zip` file; the notebook includes automatic extraction support.
 
